@@ -1,0 +1,11 @@
+# v1.1.0
+max-message-length: 100
+reward-command: 'eco give %player% %amount%'
+default-reward-amount: 10
+reward-tiers:
+  - 10
+  - 50
+  - 100
+welcome-window-seconds: 10
+first-join-message: '<#55FF55>✔</#55FF55> <gray>%player%</gray> <#55FF55>joined for the first time!</#55FF55>'
+reward-message: '<#55FF55>✔</#55FF55> <gray>You welcomed</gray> <#55FF55>%target%</#55FF55> <gray>and earned</gray> <gold>%amount%</gold> <gray>coins!</gray>'
